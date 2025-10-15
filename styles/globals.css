@@ -1,0 +1,64 @@
+/* styles/globals.css */
+
+:root {
+  --green: #3cfb16;
+  --purple: #6b0dab;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+  color: #222;
+}
+
+
+/* Reset simples */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #__next {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container utilitário */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Botões primários */
+.btn-primary {
+  background: var(--green);
+  color: #000;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  line-height: 1.12;
+}
+
+/* imagens responsivas */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* pequenas utilidades */
+.text-center { text-align:center; }
+.mt-6 { margin-top: 1.5rem; }
+.mb-6 { margin-bottom: 1.5rem; }
