@@ -1,0 +1,94 @@
+.tech-section {
+  padding: 80px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.tech-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #6b0dab, #3cfb16);
+
+  /* Compatibilidade padrão e WebKit */
+  background-clip: text;          /* Padrão */
+  -webkit-background-clip: text;  /* Chrome, Safari */
+  -webkit-text-fill-color: transparent; /* Chrome, Safari */
+  color: transparent;             /* Padrão para mostrar o gradiente */
+}
+
+.comparison {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.method {
+  flex: 1 1 300px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.method h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.method ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.method ul li {
+  margin-bottom: 12px;
+}
+
+.traditional {
+  background-color: #ffe5e5;
+  border: 1px solid #ffb3b3;
+}
+
+.traditional li::before {
+  content: "✗";
+  color: #ff4d4d;
+  margin-right: 8px;
+}
+
+.quantum {
+  background-color: #e6ffe6;
+  border: 1px solid #b3ffb3;
+}
+
+.quantum li::before {
+  content: "✓";
+  color: #00cc00;
+  margin-right: 8px;
+}
+
+.science {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: #f3f0ff;
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid #d0c4ff;
+}
+
+.science h4 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.science p {
+  font-size: 1rem;
+  color: #555;
+}

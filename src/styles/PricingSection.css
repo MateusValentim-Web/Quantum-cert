@@ -1,0 +1,127 @@
+.pricing-section {
+  padding: 80px 20px;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+.pricing-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  background: linear-gradient(to right, #6b0dab, #3cfb16);
+
+  /* Compatibilidade total */
+  background-clip: text;         /* Padrão */
+  -webkit-background-clip: text; /* Chrome, Safari */
+  -webkit-text-fill-color: transparent; /* Chrome, Safari */
+  color: transparent;            /* Padrão para mostrar o gradiente */
+}
+
+
+.pricing-section p {
+  font-size: 1.2rem;
+  margin-bottom: 50px;
+  color: #555;
+}
+
+.plans {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.plan {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.plan.popular {
+  border: 2px solid #6b0dab;
+}
+
+.plan .badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #6b0dab;
+  color: #fff;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.plan .icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.plan h3 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.plan .price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #6b0dab;
+  margin-bottom: 5px;
+}
+
+.plan .note {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.plan ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.plan ul li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.plan .btn {
+  display: inline-block;
+  background-color: #6b0dab;
+  color: #fff;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 15px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+.guarantee {
+  background: linear-gradient(135deg, #6b0dab, #3cfb16);
+  color: #fff;
+  padding: 30px 20px;
+  border-radius: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.guarantee h4 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.guarantee p {
+  font-size: 1rem;
+}

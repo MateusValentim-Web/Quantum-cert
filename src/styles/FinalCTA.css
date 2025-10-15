@@ -1,0 +1,109 @@
+.final-cta {
+  padding: 80px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  background: linear-gradient(to right, #6b0dab, #3cfb16);
+
+  /* Compatibilidade total */
+  background-clip: text;        /* Padrão */
+  -webkit-background-clip: text; /* Chrome, Safari */
+  -webkit-text-fill-color: transparent; /* Chrome, Safari */
+  color: transparent;           /* Padrão para mostrar gradiente */
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.choice {
+  background-color: #f7f7f7;
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.choice.risk {
+  border: 2px solid #ff4d4f;
+}
+
+.choice.safe {
+  border: 2px solid #3cfb16;
+}
+
+.choice h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.choice ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.choice ul li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.choice.safe .btn {
+  display: inline-block;
+  background-color: #3cfb16;
+  color: #fff;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 15px;
+  text-decoration: none;
+  margin-top: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.choice.safe .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+.final-offer {
+  background: linear-gradient(135deg, #6b0dab, #3cfb16);
+  color: #fff;
+  padding: 40px 20px;
+  border-radius: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.final-offer h4 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.final-offer p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.final-offer .offer-btn {
+  display: inline-block;
+  background-color: #fff;
+  color: #6b0dab;
+  font-weight: bold;
+  padding: 12px 25px;
+  border-radius: 15px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.final-offer .offer-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
